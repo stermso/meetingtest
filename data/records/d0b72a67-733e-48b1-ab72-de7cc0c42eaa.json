@@ -1,0 +1,31 @@
+{
+  "id": "d0b72a67-733e-48b1-ab72-de7cc0c42eaa",
+  "filename": "asr_example_zh.wav",
+  "created_at": "2025-12-15T18:15:58.790020",
+  "transcript": "欢迎大家来体验达摩院推出的语音识别模型。",
+  "duration_seconds": 0.0,
+  "summary": {
+    "overview": "欢迎大家来体验由阿里云团队推出的最新语音识别技术成果——达摩院自主研发的先进模型。",
+    "key_decisions": [
+      "[无]"
+    ],
+    "action_items": [
+      "[无]"
+    ],
+    "risks_and_suggestions": [
+      "[无]"
+    ]
+  },
+  "audio_path": "C:\\Users\\1\\AppData\\Local\\Temp\\meeting_audio_ibeibssw\\asr_example_zh_processed.wav",
+  "segments": [
+    {
+      "id": "f0aa6e9f-1c26-4fb5-b2ad-69293e229d89",
+      "text": "欢迎大家来体验达摩院推出的语音识别模型。",
+      "start_time": 0.88,
+      "end_time": 5.195,
+      "speaker_id": "S1",
+      "is_edited": false
+    }
+  ],
+  "is_modified": false
+}
